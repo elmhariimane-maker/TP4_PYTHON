@@ -7,7 +7,7 @@ Imane ELMHARI
 
 **Étape 2.** a) `SELECT * FROM machines WHERE id = 'x'; DROP TABLE releves; --'` : la table releves serait supprimée. b) Avec `with conn`, tout est annulé. Sans lui, les premières insertions restent en attente et un commit plus tard les enregistrerait.
 
-**Étape 3.** a) La base a fait le calcul, Python reçoit seulement le résultat. b) Les seuils sont dans la table machines, il faut donc relier les deux tables.
+**Étape 3.**  a) Oui, les moyennes sont identiques à celles du TP 2. Cette fois, la base a fait le calcul et Python reçoit seulement le résultat. b) Les seuils sont dans la table machines, il faut donc relier les deux tables. Au TP 2, je cherchais la fiche de la machine dans le dictionnaire machines.
 
 **Étape 4.** a) La transaction a annulé l'UPDATE. b) La base, avec la contrainte CHECK.
 
